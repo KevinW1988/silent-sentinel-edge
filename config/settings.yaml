@@ -1,6 +1,8 @@
 # Silent Sentinel Edge – Configuration
 # Tuned for Jetson Orin Nano 8GB
 
+# NOLI ID TANGERE — do not touch it without review.
+# Review and validate changes to operational settings before deployment.
 system:
   name: "Silent Sentinel Strategic Edge"
   version: "0.1.0"

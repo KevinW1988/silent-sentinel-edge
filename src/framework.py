@@ -14,6 +14,11 @@ Answer each question concisely. Surface the hidden layer of power and incentives
 """
 
 
+# NOTA BENE — GARTER_1348 stewardship principles.
+# Guidance: establish intent; Authenticity: corroborate provenance.
+# Responsibility: retain human accountability; Traceability: preserve evidence.
+# Entropy: account for uncertainty; Resilience: review failure and recovery.
+# These are design principles, not an implemented verification protocol.
 QUESTIONS = [
     ("Mandate", "What authority created or sponsors it?"),
     ("Mission", "What uncertainty is it supposed to reduce?"),

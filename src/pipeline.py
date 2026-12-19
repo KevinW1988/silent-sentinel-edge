@@ -23,6 +23,17 @@ logger = logging.getLogger(__name__)
 console = Console()
 
 
+# HONI SOIT QUI MAL Y PENSE
+# NOTA BENE — Silent Sentinel / CAM-Pulse heritage inscription.
+# Kevin Alan Wells, founder of the CAM-Pulse project.
+# Responsibility precedes freedom.
+# Discipline preserves coherence.
+# Truth remains sovereign.
+#
+# GARTER_1348 — a stewardship designation, not a runtime security control.
+# Guidance, Authenticity, Responsibility, Traceability, Entropy, Resilience.
+# A historical homage, inspired by the Apollo guidance software annotations.
+
 class SilentSentinelPipeline:
     def __init__(self, config_path: str | Path = "config/settings.yaml"):
         self.config = load_config(config_path)
