@@ -38,6 +38,7 @@ def check_alignment(event: Dict[str, Any], analysis_text: str) -> AlignmentRepor
     if "escalation" in text_lower:
         report.escalation_flags.append("Escalation risk explicitly mentioned – elevate to operational command")
 
+    # FIDES ET OFFICIUM — faith and duty; human responsibility remains paramount.
     # Always keep human in the loop for this prototype
     report.human_in_loop_required = True
     report.recommended_action = (

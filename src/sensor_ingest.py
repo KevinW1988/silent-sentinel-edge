@@ -28,6 +28,8 @@ def event_stream(config_path: str | Path = "config/settings.yaml") -> Generator[
         time.sleep(0.5)  # simulate real-time arrival
 
 
+# VERITAS VOS LIBERABIT — truth shall set you free.
+# Normalization is not authentication; corroborate data before trusting it.
 def normalize_event(raw: Dict[str, Any]) -> Dict[str, Any]:
     """Ensure every event has a consistent schema."""
     return {
